@@ -17,17 +17,6 @@ From the website, you will need to download and **extract** these zip files base
 | `zip-geocode.zip` | File used for a fall back if geocoding for an address fails |
 | `sample-files.zip` | Zip of files used for testing the system. These are used to test the system. |
 
-### Sample Files
-
-This is a list of the files inside the `sample-files.zip` file
-
-| File | Contents |
-| --- | --- |
-| `training-data-sample.csv` | Sample file used for training (Optional only if you don't have your own data for training) |
-| `monitor-data-sample.csv` | Sample file used for analyzing/monitoring (Optional only if you don't have your own data for training) |
-| `pba0020-file1-seed.csv` | Sample file used for triggering the rule PBA0020. This is the first file you will send to the monitor |
-| `pba0020-file2-monitor.csv` | Sample file used for triggering the rule PBA0020. This is the second file you will send to the monitor to trigger the rule |
-
 ---
 
 ## Step 1 — Create Your Application Folder
@@ -69,21 +58,9 @@ C:\PDMP\
 
 ---
 
-## Step 3 — Prepare Files from the Files Folder
+## Step 3 — Run the Application
 
-You will next have up to three zip files for processing. Here is what to do with each:
-
-**`zip-geocode.zip`** — Required zip code reference data.
-Extract it and place the file somewhere accessible (your application folder is a good spot). The Getting Started guide will walk you through importing it into the application.
-
-**`training-data-sample.csv`** and **`monitor-data-sample.csv`** — Sample data files, only needed if you don't have your own ASAP CSV files.
-Extract these and hold onto them for now. After you run the application for the first time (Step 5), it will automatically create `Training-Data` and `Monitor` folders inside your application folder. The Getting Started guide will tell you when and where to drop these files.
-
----
-
-## Step 4 — Run the Application
-
-Start both applications from the folder you set up in Step 2:
+Start the Web Interface applications from the folder you set up in Step 2:
 
 **Web Interface** (start this first):
 
@@ -92,20 +69,30 @@ Start both applications from the folder you set up in Step 2:
 | Windows | Double-click `PDMP.Web.Console.exe` |
 | macOS / Linux | `./PDMP.Web.Console` |
 
-**Console Service:**
-
-| OS | How to run |
-| --- | --- |
-| Windows | Double-click `PDMP.Console.exe` |
-| macOS / Linux | `./PDMP.Console` |
-
 Once the web application is running, you will need to give it the path of your working folder which you setup in step 1. After that, open your browser and navigate to `http://localhost:5000`.
 
 > **Windows paths** use  backslashes (`\`). macOS/Linux paths use forward slashes (e.g., `/home/username/pdmp`).
 > **macOS note:** You may need to allow the executables to run. Right-click → Open, or run `chmod +x PDMP.Web.Console && chmod +x PDMP.Console` first.
 
+Follow all the instructions given on the Getting Started page on the site. This will provide you with step by step instructions on getting the system running.
+
+---
+
+## Step 4 — Optional - Sample Test Training Data
+
+You will have the option to use pre-built test files that you can use for testing the system before using your live data. You These files are inside the `sample-files.zip` file that you can download.
+
+| File | Contents |
+| --- | --- |
+| `training-data-sample.csv` | Sample file used for training (Optional only if you don't have your own data for training) |
+| `monitor-data-sample.csv` | Sample file used for analyzing/monitoring (Optional only if you don't have your own data for training) |
+| `pba0020-file1-seed.csv` | Sample file used for triggering the rule PBA0020. This is the first file you will send to the monitor |
+| `pba0020-file2-monitor.csv` | Sample file used for triggering the rule PBA0020. This is the second file you will send to the monitor to trigger the rule |
+
+These would be used in the **Getting Started page** where you would import your training data.
+
 ---
 
 ## Next Steps
 
-A **Getting Started** guide is built into the application. Once the web interface is running, navigate to the Help section for step-by-step walkthrough instructions.
+A **Getting Started** guide is built into the application. Once the web interface is running, navigate to the Help section for step-by-step walkthrough instructions if it dosn't already take you there.
